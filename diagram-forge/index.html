@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diagram Forge Privacy Policy / Diagram Forge 개인정보처리방침">
+  <title>Diagram Forge Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <article class="shell">
+    <h1>Privacy Policy<br><span>개인정보처리방침</span></h1>
+    <p class="meta">Effective date · 시행일: 2026-12-27</p>
+
+    <section lang="en">
+      <h2>English</h2>
+      <p>Diagram Forge is an Atlassian Forge app for Confluence Cloud that renders Mermaid and PlantUML diagrams as macros on Confluence pages. This policy explains what data the app processes and why.</p>
+      <h3>Data the app processes</h3>
+      <ul>
+        <li>Macro configuration (the diagram language, diagram source text, theme and layout options, caption, and renderer choice) is stored in the Confluence page content and in the app's installation data in Atlassian Forge storage.</li>
+        <li><strong>Mermaid diagrams</strong> are rendered entirely in the user's browser with a renderer bundled with the app. Mermaid source is not sent to the app developer or to any third party.</li>
+        <li><strong>PlantUML diagrams</strong> are sent to the PlantUML renderer configured for the macro — the public PlantUML server (www.plantuml.com), Kroki (kroki.io), or an administrator-approved PlantUML server — solely to produce an SVG image. The source travels encoded in the request URL to that renderer. The rendered SVG is cached in the app's Atlassian Forge storage for up to 30 days, and only this app installation can read it.</li>
+      </ul>
+      <h3>Permissions</h3>
+      <p>The app requests only the <code>storage:app</code> scope. It does not read Confluence pages, spaces, users, or other content through Confluence APIs; macro configuration is provided to the app by Forge when a macro is rendered.</p>
+      <h3>Third parties, analytics, and cookies</h3>
+      <p>The app does not use analytics, advertising, or tracking cookies, and it does not sell or share data for marketing. External requests are limited to the PlantUML renderers described above (and only when a PlantUML diagram is displayed).</p>
+      <h3>Retention and deletion</h3>
+      <p>Cached rendered images expire automatically after 30 days. Macro configuration stays in the Confluence page where the author saved it, and app data is removed with the installation when the app is uninstalled.</p>
+      <h3>Contact</h3>
+      <p>Questions about privacy: <a href="mailto:ytw1122@gmail.com">ytw1122@gmail.com</a></p>
+    </section>
+
+    <section class="language" lang="ko">
+      <h2>한국어</h2>
+      <p>Diagram Forge는 Confluence Cloud에서 Mermaid·PlantUML 다이어그램을 매크로로 렌더링하는 Atlassian Forge 앱입니다. 이 문서는 앱이 처리하는 데이터와 그 목적을 설명합니다.</p>
+      <h3>처리하는 데이터</h3>
+      <ul>
+        <li>매크로 설정(다이어그램 언어, 소스 텍스트, 테마·레이아웃 옵션, 캡션, 렌더러 선택)은 Confluence 페이지 콘텐츠와 Atlassian Forge 저장소의 앱 설치 데이터에 저장됩니다.</li>
+        <li><strong>Mermaid 다이어그램</strong>은 앱에 번들된 렌더러로 사용자의 브라우저 안에서만 렌더링됩니다. Mermaid 소스는 개발자나 제3자에게 전송되지 않습니다.</li>
+        <li><strong>PlantUML 다이어그램</strong>은 매크로에 설정된 PlantUML 렌더러(공개 PlantUML 서버 www.plantuml.com, Kroki kroki.io, 또는 관리자가 허용한 자체 서버)로 SVG 이미지를 만들기 위해서만 전송됩니다. 소스는 해당 렌더러 요청 URL에 인코딩되어 전달되며, 렌더링된 SVG는 앱의 Atlassian Forge 저장소에 최대 30일 캐시되고 해당 앱 설치만 읽을 수 있습니다.</li>
+      </ul>
+      <h3>권한</h3>
+      <p>앱은 <code>storage:app</code> 스코프만 요청합니다. Confluence API로 페이지·스페이스·사용자를 읽지 않으며, 매크로 설정은 매크로 렌더링 시 Forge가 앱에 제공합니다.</p>
+      <h3>제3자·분석·쿠키</h3>
+      <p>앱은 분석·광고·추적 쿠키를 사용하지 않으며, 마케팅 목적으로 데이터를 판매하거나 공유하지 않습니다. 외부 요청은 위에 설명한 PlantUML 렌더러(PlantUML 다이어그램을 표시할 때)로만 한정됩니다.</p>
+      <h3>보유 및 삭제</h3>
+      <p>캐시된 렌더링 이미지는 30일 후 자동 만료됩니다. 매크로 설정은 작성자가 저장한 Confluence 페이지에 남으며, 앱 설치를 제거하면 앱 데이터도 함께 삭제됩니다.</p>
+      <h3>문의</h3>
+      <p>개인정보 문의: <a href="mailto:ytw1122@gmail.com">ytw1122@gmail.com</a></p>
+    </section>
+  </article>
+</body>
+</html>
