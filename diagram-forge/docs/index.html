@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diagram Forge for Confluence — documentation">
+  <title>Diagram Forge · Documentation</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <article class="shell">
+    <a class="back" href="../">← Diagram Forge</a>
+    <h1>Documentation<br><span>Diagram Forge</span></h1>
+    <p class="meta">Mermaid &amp; PlantUML diagrams for Confluence Cloud · Forge app</p>
+
+    <h2>Getting started</h2>
+    <p>Edit any Confluence Cloud page and type <code>/mermaid</code> or <code>/plantuml</code>, then choose <strong>Mermaid Diagram</strong> or <strong>PlantUML Diagram</strong>. The macro opens its editor with a sample diagram and a live preview.</p>
+    <ol>
+      <li>Write or paste the diagram source in the code editor on the left.</li>
+      <li>The preview on the right updates as you type; syntax problems are shown with line numbers.</li>
+      <li>Pick options (theme, width, caption, border, toolbar) and press <strong>Save</strong>.</li>
+    </ol>
+
+    <h2>Options</h2>
+    <ul>
+      <li><strong>Theme</strong>: Auto (follows Confluence light/dark mode), Default, Dark, Forest, Neutral, Base.</li>
+      <li><strong>Width</strong>: Fit to width (responsive) or Natural size.</li>
+      <li><strong>Caption</strong>: Optional caption shown under the diagram (200 characters max).</li>
+      <li><strong>Border</strong>: Draw a subtle frame around the diagram.</li>
+      <li><strong>Toolbar</strong>: Show the zoom / export toolbar on hover.</li>
+      <li><strong>PlantUML renderer</strong>: Public PlantUML server (<code>www.plantuml.com</code>), Kroki (<code>kroki.io</code>), or a Custom HTTPS PlantUML server that your administrator has allowlisted.</li>
+    </ul>
+
+    <h2>Export and zoom</h2>
+    <p>Hover over a diagram to show the toolbar: zoom in, zoom out, fit, download SVG, download PNG (2×, up to 4096 px), or copy the diagram source.</p>
+
+    <h2>Included pages and excerpts</h2>
+    <p>The macros work inside <strong>Include Page</strong> and <strong>Excerpt Include</strong>. Every diagram instance gets unique render and DOM IDs, waits until it has a measurable width, and re-renders when the theme changes.</p>
+
+    <h2>Data and privacy</h2>
+    <ul>
+      <li>Mermaid renders entirely in your browser; its source never leaves Confluence.</li>
+      <li>PlantUML source is sent to the configured renderer (encoded in the request URL) and the rendered SVG is cached in Forge app storage (<code>storage:app</code>) for 30 days.</li>
+      <li>The app requests only the <code>storage:app</code> scope and does not read Confluence pages, spaces or users. See the <a href="../">privacy policy</a>.</li>
+    </ul>
+
+    <h2>Limits</h2>
+    <ul>
+      <li>20,000 characters per diagram source.</li>
+      <li>512 KB per rendered SVG.</li>
+      <li>Caption up to 200 characters; custom renderer URL up to 300 characters.</li>
+    </ul>
+
+    <h2>Support</h2>
+    <p>Questions, bug reports or feature requests: <a href="mailto:ytw1122@gmail.com">ytw1122@gmail.com</a>. We usually reply within two business days.</p>
+  </article>
+</body>
+</html>
